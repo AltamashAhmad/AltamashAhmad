@@ -13,7 +13,7 @@ I build production web apps and APIs with Node.js, NestJS, TypeScript and Postgr
 - 🧠 **Before:** **Ekai** (Jun 2024 – Aug 2025), a Slack-native enterprise AI assistant with OAuth 2.0 and JWT authentication. **Quvor** (Jul 2023 – Mar 2024), React commerce pages for a European product team.
 - 🤖 **Also:** AI model evaluation on contract for Mercor, Outlier AI and Alignerr.
 - 🎓 B.Tech in Electrical Engineering, Jamia Millia Islamia (GPA 8.71/10). 235+ LeetCode problems solved.
-- 📍 Abu Dhabi, UAE. Open to US relocation and remote roles.
+- 📍 Abu Dhabi, UAE. Open to new opportunities.
 
 ---
 
